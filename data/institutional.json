@@ -13,6 +13,13 @@
       "trust_net": -29382536,
       "dealer_net": -714551,
       "inst_total_net": -11452094
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": 18284583,
+      "trust_net": -23736308,
+      "dealer_net": 881794,
+      "inst_total_net": -4569931
     }
   ],
   "1513": [
@@ -29,6 +36,13 @@
       "trust_net": -173775,
       "dealer_net": 71275,
       "inst_total_net": 533355
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": 417282,
+      "trust_net": -214208,
+      "dealer_net": 26203,
+      "inst_total_net": 229277
     }
   ],
   "1515": [
@@ -45,6 +59,13 @@
       "trust_net": 0,
       "dealer_net": 7584,
       "inst_total_net": 65735
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -32293,
+      "trust_net": 0,
+      "dealer_net": -265,
+      "inst_total_net": -32558
     }
   ],
   "1584": [
@@ -61,6 +82,13 @@
       "trust_net": 0,
       "dealer_net": -200,
       "inst_total_net": 101372
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": 27953,
+      "trust_net": 0,
+      "dealer_net": 3960,
+      "inst_total_net": 31913
     }
   ],
   "1605": [
@@ -77,6 +105,13 @@
       "trust_net": -46975,
       "dealer_net": 200644,
       "inst_total_net": -920551
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -800220,
+      "trust_net": 0,
+      "dealer_net": 390459,
+      "inst_total_net": -409761
     }
   ],
   "2059": [
@@ -93,6 +128,13 @@
       "trust_net": 114490,
       "dealer_net": -11200,
       "inst_total_net": -41017
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": 14229,
+      "trust_net": -25635,
+      "dealer_net": -8061,
+      "inst_total_net": -19467
     }
   ],
   "2303": [
@@ -109,6 +151,13 @@
       "trust_net": 28887927,
       "dealer_net": -150083,
       "inst_total_net": -3302737
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -25165874,
+      "trust_net": 11120790,
+      "dealer_net": -4237,
+      "inst_total_net": -14049321
     }
   ],
   "2305": [
@@ -125,6 +174,13 @@
       "trust_net": 0,
       "dealer_net": -736,
       "inst_total_net": -19421
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -210489,
+      "trust_net": 0,
+      "dealer_net": -1247,
+      "inst_total_net": -211736
     }
   ],
   "2317": [
@@ -141,6 +197,13 @@
       "trust_net": 13271665,
       "dealer_net": 358469,
       "inst_total_net": 16522031
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -8239321,
+      "trust_net": 10347519,
+      "dealer_net": 151313,
+      "inst_total_net": 2259511
     }
   ],
   "2327": [
@@ -157,6 +220,13 @@
       "trust_net": -849115,
       "dealer_net": -142180,
       "inst_total_net": 1466905
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -909502,
+      "trust_net": -373303,
+      "dealer_net": -99176,
+      "inst_total_net": -1381981
     }
   ],
   "2330": [
@@ -173,6 +243,13 @@
       "trust_net": -2788631,
       "dealer_net": 881056,
       "inst_total_net": 4572542
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -6569925,
+      "trust_net": 343492,
+      "dealer_net": 744831,
+      "inst_total_net": -5481602
     }
   ],
   "2393": [
@@ -189,6 +266,13 @@
       "trust_net": 1119507,
       "dealer_net": 19953,
       "inst_total_net": -302614
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -542008,
+      "trust_net": 602000,
+      "dealer_net": 5319,
+      "inst_total_net": 65311
     }
   ],
   "2408": [
@@ -205,6 +289,13 @@
       "trust_net": 11645649,
       "dealer_net": -449796,
       "inst_total_net": -7819127
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -11610095,
+      "trust_net": 9305847,
+      "dealer_net": 138941,
+      "inst_total_net": -2165307
     }
   ],
   "2409": [
@@ -221,6 +312,13 @@
       "trust_net": -87694,
       "dealer_net": 865581,
       "inst_total_net": -3771138
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -774951,
+      "trust_net": 5000,
+      "dealer_net": -302922,
+      "inst_total_net": -1072873
     }
   ],
   "2449": [
@@ -237,6 +335,13 @@
       "trust_net": -31789819,
       "dealer_net": -372259,
       "inst_total_net": 714451
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -5857360,
+      "trust_net": 5268250,
+      "dealer_net": -33878,
+      "inst_total_net": -622988
     }
   ],
   "2454": [
@@ -253,6 +358,13 @@
       "trust_net": -742335,
       "dealer_net": 32103,
       "inst_total_net": 1172760
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": 558034,
+      "trust_net": -357700,
+      "dealer_net": -11827,
+      "inst_total_net": 188507
     }
   ],
   "2481": [
@@ -269,6 +381,13 @@
       "trust_net": -94183,
       "dealer_net": 215228,
       "inst_total_net": 199656
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -465160,
+      "trust_net": 0,
+      "dealer_net": -18600,
+      "inst_total_net": -483760
     }
   ],
   "2489": [
@@ -285,6 +404,13 @@
       "trust_net": 1000,
       "dealer_net": 59441,
       "inst_total_net": 975448
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": 404627,
+      "trust_net": -5400,
+      "dealer_net": 35184,
+      "inst_total_net": 434411
     }
   ],
   "2540": [
@@ -301,6 +427,13 @@
       "trust_net": 1737,
       "dealer_net": -19000,
       "inst_total_net": -319060
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -169909,
+      "trust_net": 0,
+      "dealer_net": -19000,
+      "inst_total_net": -188909
     }
   ],
   "2883": [
@@ -317,6 +450,13 @@
       "trust_net": -14454249,
       "dealer_net": 1862382,
       "inst_total_net": 10162942
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": 5723463,
+      "trust_net": -8584551,
+      "dealer_net": 730178,
+      "inst_total_net": -2130910
     }
   ],
   "2885": [
@@ -333,6 +473,13 @@
       "trust_net": -474718,
       "dealer_net": 563898,
       "inst_total_net": 2182831
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": 710262,
+      "trust_net": -878001,
+      "dealer_net": 490759,
+      "inst_total_net": 323020
     }
   ],
   "2887": [
@@ -349,6 +496,13 @@
       "trust_net": -23392769,
       "dealer_net": -1223433,
       "inst_total_net": 4237349
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": 7416321,
+      "trust_net": -10788104,
+      "dealer_net": 1121358,
+      "inst_total_net": -2250425
     }
   ],
   "3023": [
@@ -365,6 +519,13 @@
       "trust_net": -82334,
       "dealer_net": 15470,
       "inst_total_net": 462506
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": 71873,
+      "trust_net": 617000,
+      "dealer_net": 23030,
+      "inst_total_net": 711903
     }
   ],
   "3092": [
@@ -381,6 +542,13 @@
       "trust_net": 0,
       "dealer_net": 1000,
       "inst_total_net": 40000
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": 22000,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "inst_total_net": 22000
     }
   ],
   "3231": [
@@ -397,6 +565,13 @@
       "trust_net": 8808420,
       "dealer_net": 123998,
       "inst_total_net": 10951479
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -1788341,
+      "trust_net": 1653713,
+      "dealer_net": -1691721,
+      "inst_total_net": -1826349
     }
   ],
   "3287": [
@@ -413,6 +588,13 @@
       "trust_net": 0,
       "dealer_net": -11,
       "inst_total_net": 44969
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -91464,
+      "trust_net": 0,
+      "dealer_net": 19000,
+      "inst_total_net": -72464
     }
   ],
   "3293": [
@@ -429,6 +611,13 @@
       "trust_net": -1467000,
       "dealer_net": 6229,
       "inst_total_net": 189856
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": 904013,
+      "trust_net": -1255000,
+      "dealer_net": 15741,
+      "inst_total_net": -335246
     }
   ],
   "3450": [
@@ -445,6 +634,13 @@
       "trust_net": -18623,
       "dealer_net": -19146,
       "inst_total_net": -274350
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -1065811,
+      "trust_net": 0,
+      "dealer_net": -132056,
+      "inst_total_net": -1197867
     }
   ],
   "3481": [
@@ -461,6 +657,13 @@
       "trust_net": -85065,
       "dealer_net": 1415293,
       "inst_total_net": 4203777
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": 2434402,
+      "trust_net": 2000,
+      "dealer_net": -675741,
+      "inst_total_net": 1760661
     }
   ],
   "3583": [
@@ -477,6 +680,13 @@
       "trust_net": 990,
       "dealer_net": 394,
       "inst_total_net": -174917
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -181948,
+      "trust_net": 0,
+      "dealer_net": 1158,
+      "inst_total_net": -180790
     }
   ],
   "4551": [
@@ -493,6 +703,13 @@
       "trust_net": 0,
       "dealer_net": 4688,
       "inst_total_net": 208546
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": 101230,
+      "trust_net": 0,
+      "dealer_net": 9369,
+      "inst_total_net": 110599
     }
   ],
   "4563": [
@@ -509,6 +726,13 @@
       "trust_net": 0,
       "dealer_net": -1,
       "inst_total_net": 15421
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": 23057,
+      "trust_net": 0,
+      "dealer_net": -9159,
+      "inst_total_net": 13898
     }
   ],
   "4967": [
@@ -525,6 +749,13 @@
       "trust_net": 0,
       "dealer_net": -10510,
       "inst_total_net": 64514
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -42594,
+      "trust_net": -79000,
+      "dealer_net": 1242,
+      "inst_total_net": -120352
     }
   ],
   "5292": [
@@ -541,6 +772,13 @@
       "trust_net": 0,
       "dealer_net": 4579,
       "inst_total_net": 11814
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -10100,
+      "trust_net": 0,
+      "dealer_net": 355,
+      "inst_total_net": -9745
     }
   ],
   "5351": [
@@ -557,6 +795,13 @@
       "trust_net": 0,
       "dealer_net": 36127,
       "inst_total_net": -409980
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": 174204,
+      "trust_net": 5000,
+      "dealer_net": 30719,
+      "inst_total_net": 209923
     }
   ],
   "6173": [
@@ -573,6 +818,13 @@
       "trust_net": 0,
       "dealer_net": -98339,
       "inst_total_net": -531569
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": 366696,
+      "trust_net": 0,
+      "dealer_net": -39569,
+      "inst_total_net": 327127
     }
   ],
   "6182": [
@@ -589,6 +841,13 @@
       "trust_net": 0,
       "dealer_net": 157490,
       "inst_total_net": 928223
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -132889,
+      "trust_net": 0,
+      "dealer_net": -438756,
+      "inst_total_net": -571645
     }
   ],
   "6187": [
@@ -605,6 +864,13 @@
       "trust_net": -118000,
       "dealer_net": 3816,
       "inst_total_net": 1685
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -41232,
+      "trust_net": -75000,
+      "dealer_net": -4635,
+      "inst_total_net": -120867
     }
   ],
   "6213": [
@@ -621,6 +887,13 @@
       "trust_net": 5356994,
       "dealer_net": -204401,
       "inst_total_net": -5003672
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -1826135,
+      "trust_net": 2082000,
+      "dealer_net": -141742,
+      "inst_total_net": 114123
     }
   ],
   "6426": [
@@ -637,6 +910,13 @@
       "trust_net": 0,
       "dealer_net": 7046,
       "inst_total_net": 154694
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -215012,
+      "trust_net": 0,
+      "dealer_net": 13474,
+      "inst_total_net": -201538
     }
   ],
   "6531": [
@@ -653,6 +933,13 @@
       "trust_net": -6572,
       "dealer_net": -9992,
       "inst_total_net": -235625
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -770628,
+      "trust_net": 925000,
+      "dealer_net": -4045,
+      "inst_total_net": 150327
     }
   ],
   "8046": [
@@ -669,6 +956,13 @@
       "trust_net": -124734,
       "dealer_net": 75696,
       "inst_total_net": -185214
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -145239,
+      "trust_net": -189253,
+      "dealer_net": 131813,
+      "inst_total_net": -202679
     }
   ],
   "00881": [
@@ -685,6 +979,13 @@
       "trust_net": 0,
       "dealer_net": 157363,
       "inst_total_net": -1023870
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -836498,
+      "trust_net": 0,
+      "dealer_net": -1082155,
+      "inst_total_net": -1918653
     }
   ],
   "00935": [
@@ -701,6 +1002,13 @@
       "trust_net": 188000,
       "dealer_net": -32316,
       "inst_total_net": -267316
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -377000,
+      "trust_net": 0,
+      "dealer_net": 210288,
+      "inst_total_net": -166712
     }
   ],
   "00631L": [
@@ -717,6 +1025,13 @@
       "trust_net": 0,
       "dealer_net": 106435102,
       "inst_total_net": 126882202
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -13351332,
+      "trust_net": 0,
+      "dealer_net": -19029423,
+      "inst_total_net": -32380755
     }
   ],
   "0050": [
@@ -733,6 +1048,13 @@
       "trust_net": 1870000,
       "dealer_net": 16703423,
       "inst_total_net": 28807348
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -13585376,
+      "trust_net": 1620000,
+      "dealer_net": -13329001,
+      "inst_total_net": -25294377
     }
   ],
   "0056": [
@@ -749,6 +1071,13 @@
       "trust_net": 0,
       "dealer_net": -7313600,
       "inst_total_net": -15177714
+    },
+    {
+      "date": "2026-12-22",
+      "foreign_net": -3538917,
+      "trust_net": 152000,
+      "dealer_net": -12415968,
+      "inst_total_net": -15802885
     }
   ]
 }
